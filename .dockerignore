@@ -1,0 +1,43 @@
+# Controle de Versão e Documentação
+.git
+.gitignore
+README.md
+
+# Dependências Locais (devem ser instaladas dentro da imagem)
+node_modules
+.pnpm-store
+
+# Arquivos de Build Locais
+dist
+build
+out
+.cache
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variáveis de Ambiente e Segredos
+.env
+.env.*
+!.env.example
+
+# Arquivos e Configurações do Docker
+.dockerignore
+Dockerfile*
+docker-compose*.yml
+
+# IDEs e Editores
+.vscode
+.idea
+*.sublime-*
+
+# Arquivos Temporários e do SO
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
