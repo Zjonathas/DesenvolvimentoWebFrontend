@@ -9,7 +9,7 @@
 </head>
 
 <body class="min-h-screen bg-slate-950 text-slate-100">
-    <header class="flex items-center justify-between gap-6">
+    <header class="flex items-center justify-between gap-8 px-6 py-6">
         <a href="#inicio">Festival Entre Mundos</a>
         <nav class="flex gap-5" aria-label="Navegação principal">
             <a href="#programacao" aria-current="page">Programação</a>
@@ -19,16 +19,17 @@
     </header>
 
     <main id="inicio" class="min-h-screen bg-slate-800 text-slate-100">
-        <section aria-labelledby="titulo-programacao">
+        <section class="mx-auto max-w-5xl px-6 py-12" aria-labelledby="titulo-programacao">
             <p class="font-semibold uppercase tracking-wider text-blue-500">Programação de sábado</p>
-            <h1 class="text-4xl sm:text-5xl font-extrabold uppercase tracking-tight text-white" id="titulo-programacao">
+            <h1 class="mt-2 text-4xl sm:text-5xl font-extrabold uppercase tracking-tight text-white"
+                id="titulo-programacao">
                 Encontros
                 entre
                 música, imagem e movimento</h1>
-            <p class="font-semibold uppercase tracking-wider text-blue-500">Escolha uma atividade e conheça
+            <p class="mt-4 font-semibold uppercase tracking-wider text-blue-500">Escolha uma atividade e conheça
                 artistas de diferentes linguagens.</p>
 
-            <dl class="flex gap-4">
+            <dl class="mt-10 flex gap-4">
                 <div>
                     <dt class="text-sm text-slate-400">Data</dt>
                     <dd class="mt-1 font-semibold text-white">12 de setembro</dd>
@@ -43,7 +44,7 @@
                 </div>
             </dl>
 
-            <div class="grid grid-cols-3 gap-6" id="programacao">
+            <div class="mt-12 grid grid-cols-3 gap-6" id="programacao">
                 <article
                     class="relative flex h-full flex-col rounded-xl border border-slate-700 bg-slate-700 p-6 shadow-lg">
                     <span
@@ -53,8 +54,8 @@
                     <p><time datetime="2026-09-12T14:00">14h</time> · Palco Jardim</p>
                     <h2>Corpos em trânsito</h2>
                     <p>Dança</p>
-                    <p>Performance que investiga deslocamento, memória e território.</p>
-                    <a class="mt-auto inline-flex rounded-md bg-blue-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-blue-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
+                    <p class="mb-6">Performance que investiga deslocamento, memória e território.</p>
+                    <a class="mt-auto inline-flex rounded-md bg-blue-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
                         href="#corpos-em-transito">
                         Consultar detalhes
                     </a>
@@ -64,8 +65,8 @@
                     <p><time datetime="2026-09-12T16:30">16h30</time> · Sala Imersiva</p>
                     <h2>Cartografias luminosas</h2>
                     <p>Arte digital</p>
-                    <p>Instalação audiovisual criada a partir de dados da cidade.</p>
-                    <a class="mt-auto inline-flex rounded-md bg-blue-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-blue-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
+                    <p class="mb-6">Instalação audiovisual criada a partir de dados da cidade.</p>
+                    <a class="mt-auto inline-flex rounded-md bg-blue-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
                         href="#cartografias-luminosas">Consultar detalhes</a>
                 </article>
 
@@ -73,8 +74,8 @@
                     <p><time datetime="2026-09-12T19:00">19h</time> · Palco Central</p>
                     <h2>Ritmos do litoral</h2>
                     <p>Música</p>
-                    <p>Concerto que aproxima instrumentos tradicionais e música eletrônica.</p>
-                    <a class="mt-auto inline-flex rounded-md bg-blue-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-blue-500 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
+                    <p class="mb-6">Concerto que aproxima instrumentos tradicionais e música eletrônica.</p>
+                    <a class="mt-auto inline-flex rounded-md bg-blue-600 px-4 py-3 font-semibold text-white transition-colors hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600"
                         href="#ritmos-do-litoral">Consultar detalhes</a>
                 </article>
             </div>
